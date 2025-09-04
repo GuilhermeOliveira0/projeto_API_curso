@@ -4,9 +4,21 @@ import Alunos from "./Alunos";
 function App() {
   return (
     <div>
-      <nav className="navbar navbar-dark bg-dark">
+      <nav className="modern-navbar">
         <div className="container">
-          <span className="navbar-brand mb-0 h1">Cadastro de Alunos</span>
+          <div className="navbar-content">
+            <div className="navbar-brand">
+              <span className="brand-icon">🎓</span>
+              <span className="brand-text">EduManager</span>
+              <span className="brand-subtitle">Sistema de Gestão Acadêmica</span>
+            </div>
+            <div className="navbar-actions">
+              <div className="status-indicator">
+                <span className="status-dot"></span>
+                <span className="status-text">Online</span>
+              </div>
+            </div>
+          </div>
         </div>
       </nav>
       <Alunos />

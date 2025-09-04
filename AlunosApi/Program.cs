@@ -3,16 +3,16 @@ using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// 1?? Adiciona o DbContext com SQLite
+// Adiciona o DbContext com SQLite
 builder.Services.AddDbContext<AppDbContext>(options =>
     options.UseSqlite(builder.Configuration.GetConnectionString("DefaultConnection")));
 
-// 2?? Adiciona suporte a controllers, Swagger, etc.
+//  Adiciona suporte a controllers, Swagger, etc.
 builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
-// 3?? Adiciona CORS: permite acesso do React nas portas 3000 e 3001
+//  Adiciona CORS: permite acesso do React nas portas 3000 e 3001
 builder.Services.AddCors(options =>
 {
     options.AddPolicy("ReactPolicy", policy =>
@@ -44,13 +44,13 @@ if (!app.Environment.IsDevelopment())
     app.UseHttpsRedirection();
 }
 
-// 5?? Aplica a poltica de CORS antes do Authorization
+//  Aplica a poltica de CORS antes do Authorization
 app.UseCors("ReactPolicy");
 
-// 6?? Middleware de autorizao
+//  Middleware de autorizao
 app.UseAuthorization();
 
-// 7?? Mapeia os endpoints dos controllers
+//  Mapeia os endpoints dos controllers
 app.MapControllers();
 
 app.Run();

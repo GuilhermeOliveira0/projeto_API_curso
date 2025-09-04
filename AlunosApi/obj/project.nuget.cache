@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "UzdM6Zvl8y4=",
+  "dgSpecHash": "ExmblwUlVIs=",
   "success": true,
-  "projectFilePath": "C:\\Users\\guilh\\Downloads\\Web-Api-em-.Net-React-1\\Web-Api-em-.Net-React\\AlunosApi\\AlunosApi.csproj",
+  "projectFilePath": "C:\\Users\\guilh\\OneDrive\\Área de Trabalho\\P-API\\AlunosApi\\AlunosApi.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\guilh\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512",
     "C:\\Users\\guilh\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\7.0.0\\microsoft.bcl.asyncinterfaces.7.0.0.nupkg.sha512",

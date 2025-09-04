@@ -3659,11 +3659,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\guilh\\Downloads\\Web-Api-em-.Net-React-1\\Web-Api-em-.Net-React\\AlunosApi\\AlunosApi.csproj",
+      "projectUniqueName": "C:\\Users\\guilh\\OneDrive\\Área de Trabalho\\P-API\\AlunosApi\\AlunosApi.csproj",
       "projectName": "AlunosApi",
-      "projectPath": "C:\\Users\\guilh\\Downloads\\Web-Api-em-.Net-React-1\\Web-Api-em-.Net-React\\AlunosApi\\AlunosApi.csproj",
+      "projectPath": "C:\\Users\\guilh\\OneDrive\\Área de Trabalho\\P-API\\AlunosApi\\AlunosApi.csproj",
       "packagesPath": "C:\\Users\\guilh\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\guilh\\Downloads\\Web-Api-em-.Net-React-1\\Web-Api-em-.Net-React\\AlunosApi\\obj\\",
+      "outputPath": "C:\\Users\\guilh\\OneDrive\\Área de Trabalho\\P-API\\AlunosApi\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

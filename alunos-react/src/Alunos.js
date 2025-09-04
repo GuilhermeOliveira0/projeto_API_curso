@@ -89,7 +89,7 @@ export default function Alunos() {
   return (
     <div className="App">
       <div className="container">
-        <h1 className="main-title fade-in-up">🎓 Gerenciamento de Alunos</h1>
+        <h1 className="main-title fade-in-up">📚 Painel de Controle Acadêmico</h1>
 
         {loading && (
           <div className="alert alert-info fade-in-up">
@@ -100,7 +100,14 @@ export default function Alunos() {
         {error && <div className="alert alert-danger fade-in-up">{error}</div>}
 
         {/* Lista de Alunos */}
-        <div className="table-container fade-in-up">
+        <div className="modern-card table-container fade-in-up">
+          <div className="card-header-modern">
+            <h2 className="card-title-modern">
+              <span className="title-icon">👥</span>
+              Alunos Cadastrados
+              <span className="student-count">{alunos.length}</span>
+            </h2>
+          </div>
           <table className="table">
             <thead>
               <tr>
@@ -113,16 +120,27 @@ export default function Alunos() {
             <tbody>
               {alunos.length === 0 && !loading ? (
                 <tr>
-                  <td colSpan="4" style={{textAlign: 'center', padding: '2rem', color: '#6c757d'}}>
-                    📝 Nenhum aluno cadastrado ainda
+                  <td colSpan="4" style={{textAlign: 'center', padding: '3rem', color: '#6c757d'}}>
+                    <div className="empty-state">
+                      <div className="empty-icon">📚</div>
+                      <div className="empty-title">Nenhum aluno cadastrado</div>
+                      <div className="empty-subtitle">Comece adicionando seu primeiro aluno abaixo!</div>
+                    </div>
                   </td>
                 </tr>
               ) : (
-                alunos.map((a) => (
-                  <tr key={a.id} className="interactive">
-                    <td><strong>{a.nome}</strong></td>
-                    <td>{a.email}</td>
-                    <td>{a.idade} anos</td>
+                alunos.map((a, index) => (
+                  <tr key={a.id} className="interactive table-row-modern" style={{animationDelay: `${index * 0.1}s`}}>
+                    <td>
+                      <div className="student-info">
+                        <div className="student-avatar">{a.nome.charAt(0).toUpperCase()}</div>
+                        <strong>{a.nome}</strong>
+                      </div>
+                    </td>
+                    <td className="email-cell">{a.email}</td>
+                    <td>
+                      <span className="age-badge">{a.idade} anos</span>
+                    </td>
                     <td style={{textAlign: 'center'}}>
                       <button 
                         className="btn btn-warning btn-sm me-2" 
@@ -147,10 +165,14 @@ export default function Alunos() {
         </div>
 
         {/* Formulário */}
-        <div className="form-container fade-in-up">
-          <h3 className="form-title">
-            {editMode ? "✏️ Editar Aluno" : "➕ Adicionar Novo Aluno"}
-          </h3>
+        <div className="modern-card form-container fade-in-up">
+          <div className="card-header-modern">
+            <h3 className="card-title-modern">
+              <span className="title-icon">{editMode ? "✏️" : "➕"}</span>
+              {editMode ? "Editar Aluno" : "Adicionar Novo Aluno"}
+            </h3>
+          </div>
+          <div className="card-body-modern">
           <div style={{display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '1rem', alignItems: 'end'}}>
             <div>
               <input
@@ -207,6 +229,7 @@ export default function Alunos() {
               </button>
             </div>
           )}
+          </div>
         </div>
       </div>
     </div>

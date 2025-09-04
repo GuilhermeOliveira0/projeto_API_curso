@@ -1,30 +1,30 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\guilh\\Downloads\\Web-Api-em-.Net-React-1\\Web-Api-em-.Net-React\\AlunosApi\\",
+  "WorkspaceRootPath": "C:\\Users\\guilh\\OneDrive\\\u00C1rea de Trabalho\\P-API\\AlunosApi\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F4B33D27-2C13-4F96-940C-AC043BFF946B}|AlunosApi.csproj|c:\\users\\guilh\\downloads\\web-api-em-.net-react-1\\web-api-em-.net-react\\alunosapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F4B33D27-2C13-4F96-940C-AC043BFF946B}|AlunosApi.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F4B33D27-2C13-4F96-940C-AC043BFF946B}|AlunosApi.csproj|c:\\users\\guilh\\downloads\\web-api-em-.net-react-1\\web-api-em-.net-react\\alunosapi\\controllers\\alunoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{F4B33D27-2C13-4F96-940C-AC043BFF946B}|AlunosApi.csproj|c:\\users\\guilh\\onedrive\\\u00E1rea de trabalho\\p-api\\alunosapi\\controllers\\alunoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F4B33D27-2C13-4F96-940C-AC043BFF946B}|AlunosApi.csproj|solutionrelative:controllers\\alunoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F4B33D27-2C13-4F96-940C-AC043BFF946B}|AlunosApi.csproj|c:\\users\\guilh\\downloads\\web-api-em-.net-react-1\\web-api-em-.net-react\\alunosapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{F4B33D27-2C13-4F96-940C-AC043BFF946B}|AlunosApi.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{F4B33D27-2C13-4F96-940C-AC043BFF946B}|AlunosApi.csproj|c:\\users\\guilh\\onedrive\\\u00E1rea de trabalho\\p-api\\alunosapi\\models\\aluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4B33D27-2C13-4F96-940C-AC043BFF946B}|AlunosApi.csproj|solutionrelative:models\\aluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F4B33D27-2C13-4F96-940C-AC043BFF946B}|AlunosApi.csproj|c:\\users\\guilh\\downloads\\web-api-em-.net-react-1\\web-api-em-.net-react\\alunosapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{F4B33D27-2C13-4F96-940C-AC043BFF946B}|AlunosApi.csproj|c:\\users\\guilh\\onedrive\\\u00E1rea de trabalho\\p-api\\alunosapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F4B33D27-2C13-4F96-940C-AC043BFF946B}|AlunosApi.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F4B33D27-2C13-4F96-940C-AC043BFF946B}|AlunosApi.csproj|c:\\users\\guilh\\downloads\\web-api-em-.net-react-1\\web-api-em-.net-react\\alunosapi\\alunosapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{F4B33D27-2C13-4F96-940C-AC043BFF946B}|AlunosApi.csproj|solutionrelative:alunosapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{F4B33D27-2C13-4F96-940C-AC043BFF946B}|AlunosApi.csproj|c:\\users\\guilh\\onedrive\\\u00E1rea de trabalho\\p-api\\alunosapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4B33D27-2C13-4F96-940C-AC043BFF946B}|AlunosApi.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F4B33D27-2C13-4F96-940C-AC043BFF946B}|AlunosApi.csproj|c:\\users\\guilh\\downloads\\web-api-em-.net-react-1\\web-api-em-.net-react\\alunosapi\\models\\aluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F4B33D27-2C13-4F96-940C-AC043BFF946B}|AlunosApi.csproj|solutionrelative:models\\aluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F4B33D27-2C13-4F96-940C-AC043BFF946B}|AlunosApi.csproj|c:\\users\\guilh\\onedrive\\\u00E1rea de trabalho\\p-api\\alunosapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F4B33D27-2C13-4F96-940C-AC043BFF946B}|AlunosApi.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4B33D27-2C13-4F96-940C-AC043BFF946B}|AlunosApi.csproj|c:\\users\\guilh\\onedrive\\\u00E1rea de trabalho\\p-api\\alunosapi\\alunosapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F4B33D27-2C13-4F96-940C-AC043BFF946B}|AlunosApi.csproj|solutionrelative:alunosapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,40 +34,41 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "AlunosController.cs",
-              "DocumentMoniker": "C:\\Users\\guilh\\Downloads\\Web-Api-em-.Net-React-1\\Web-Api-em-.Net-React\\AlunosApi\\Controllers\\AlunosController.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\OneDrive\\\u00C1rea de Trabalho\\P-API\\AlunosApi\\Controllers\\AlunosController.cs",
               "RelativeDocumentMoniker": "Controllers\\AlunosController.cs",
-              "ToolTip": "C:\\Users\\guilh\\Downloads\\Web-Api-em-.Net-React-1\\Web-Api-em-.Net-React\\AlunosApi\\Controllers\\AlunosController.cs",
+              "ToolTip": "C:\\Users\\guilh\\OneDrive\\\u00C1rea de Trabalho\\P-API\\AlunosApi\\Controllers\\AlunosController.cs",
               "RelativeToolTip": "Controllers\\AlunosController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAACoAAAAAAAAAAAAowD0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-26T16:45:54.124Z"
+              "WhenOpened": "2025-08-26T16:45:54.124Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\guilh\\Downloads\\Web-Api-em-.Net-React-1\\Web-Api-em-.Net-React\\AlunosApi\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\OneDrive\\\u00C1rea de Trabalho\\P-API\\AlunosApi\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Users\\guilh\\Downloads\\Web-Api-em-.Net-React-1\\Web-Api-em-.Net-React\\AlunosApi\\Program.cs",
+              "ToolTip": "C:\\Users\\guilh\\OneDrive\\\u00C1rea de Trabalho\\P-API\\AlunosApi\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAiwBUAAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAACAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-26T16:45:31.872Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\guilh\\Downloads\\Web-Api-em-.Net-React-1\\Web-Api-em-.Net-React\\AlunosApi\\appsettings.json",
+              "DocumentMoniker": "C:\\Users\\guilh\\OneDrive\\\u00C1rea de Trabalho\\P-API\\AlunosApi\\appsettings.json",
               "RelativeDocumentMoniker": "appsettings.json",
-              "ToolTip": "C:\\Users\\guilh\\Downloads\\Web-Api-em-.Net-React-1\\Web-Api-em-.Net-React\\AlunosApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\guilh\\OneDrive\\\u00C1rea de Trabalho\\P-API\\AlunosApi\\appsettings.json",
               "RelativeToolTip": "appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
@@ -75,35 +76,37 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "AppDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\guilh\\Downloads\\Web-Api-em-.Net-React-1\\Web-Api-em-.Net-React\\AlunosApi\\Data\\AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\OneDrive\\\u00C1rea de Trabalho\\P-API\\AlunosApi\\Data\\AppDbContext.cs",
               "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
-              "ToolTip": "C:\\Users\\guilh\\Downloads\\Web-Api-em-.Net-React-1\\Web-Api-em-.Net-React\\AlunosApi\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\guilh\\OneDrive\\\u00C1rea de Trabalho\\P-API\\AlunosApi\\Data\\AppDbContext.cs",
               "RelativeToolTip": "Data\\AppDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-26T16:45:05.45Z"
+              "WhenOpened": "2025-08-26T16:45:05.45Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Aluno.cs",
+              "DocumentMoniker": "C:\\Users\\guilh\\OneDrive\\\u00C1rea de Trabalho\\P-API\\AlunosApi\\Models\\Aluno.cs",
+              "RelativeDocumentMoniker": "Models\\Aluno.cs",
+              "ToolTip": "C:\\Users\\guilh\\OneDrive\\\u00C1rea de Trabalho\\P-API\\AlunosApi\\Models\\Aluno.cs",
+              "RelativeToolTip": "Models\\Aluno.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAcwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T16:44:29.88Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "Aluno.cs",
-              "DocumentMoniker": "C:\\Users\\guilh\\Downloads\\Web-Api-em-.Net-React-1\\Web-Api-em-.Net-React\\AlunosApi\\Models\\Aluno.cs",
-              "RelativeDocumentMoniker": "Models\\Aluno.cs",
-              "ToolTip": "C:\\Users\\guilh\\Downloads\\Web-Api-em-.Net-React-1\\Web-Api-em-.Net-React\\AlunosApi\\Models\\Aluno.cs",
-              "RelativeToolTip": "Models\\Aluno.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAcwBYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-26T16:44:29.88Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
               "Title": "AlunosApi.csproj",
-              "DocumentMoniker": "C:\\Users\\guilh\\Downloads\\Web-Api-em-.Net-React-1\\Web-Api-em-.Net-React\\AlunosApi\\AlunosApi.csproj",
+              "DocumentMoniker": "C:\\Users\\guilh\\OneDrive\\\u00C1rea de Trabalho\\P-API\\AlunosApi\\AlunosApi.csproj",
               "RelativeDocumentMoniker": "AlunosApi.csproj",
-              "ToolTip": "C:\\Users\\guilh\\Downloads\\Web-Api-em-.Net-React-1\\Web-Api-em-.Net-React\\AlunosApi\\AlunosApi.csproj",
+              "ToolTip": "C:\\Users\\guilh\\OneDrive\\\u00C1rea de Trabalho\\P-API\\AlunosApi\\AlunosApi.csproj",
               "RelativeToolTip": "AlunosApi.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
